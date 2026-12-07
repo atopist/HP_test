@@ -1,0 +1,6 @@
+{
+  "name": "LEE TAE YONG — Artist Portfolio",
+  "description": "3D spatial artist portfolio homepage for Lee Tae Yong featuring floating glass navigation windows in a luminous sky-blue atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

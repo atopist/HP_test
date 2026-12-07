@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', 'Noto Sans KR', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans KR', 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-geometric: 'Outfit', 'Noto Sans KR', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background: linear-gradient(180deg, #4fa8f0 0%, #9ad6ff 48%, #e4f5ff 100%);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+.font-geometric {
+  font-family: var(--font-geometric);
+}
